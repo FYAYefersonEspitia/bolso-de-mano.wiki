@@ -7,6 +7,6 @@ integrantes: Yeferson Londoño-Jorge jimenez
 
 
 # 3-INFORMACION : los bolsos son grandes aliados de la mujer, para transportar sus mas apreciados  artículos; algunos ejemplos de bolsos serian:
-# bolso de mano
-# bolso de viajes
-# bolso deportivo
+ bolso de mano
+ bolso de viajes
+ bolso deportivo
