@@ -9,7 +9,7 @@ integrantes: Yeferson Londoño-Jorge jimenez
 
 
 
-# 2-poco espacio en el bolsillo de las mujeres para llevar sus objetos personales.
+# 2-Análisis, delimitación de la situación problema.poco espacio en el bolsillo de las mujeres para llevar sus objetos personales.
 
 # 3-INFORMACION : los bolsos son grandes aliados de la mujer, para transportar sus mas apreciados  artículos; algunos ejemplos de bolsos serian:
 # bolso de mano
