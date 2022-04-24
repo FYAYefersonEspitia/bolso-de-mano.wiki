@@ -1,7 +1,7 @@
 nombre: bolso de mano
 integrantes: Yeferson Londoño-Jorge Jiménez
  
-# 2-Formulación de la situación problema: el problema seria la falta de espacio en las prendas de las mujeres. La solución seria un bolso de mano no muy grande pero con el espacio suficiente para llevar los útiles necesarios para cada ocasión.
+# 1-Formulación de la situación problema: el problema seria la falta de espacio en las prendas de las mujeres. La solución seria un bolso de mano no muy grande pero con el espacio suficiente para llevar los útiles necesarios para cada ocasión.
 
 
 # 2-Análisis, delimitación de la situación problema: Poco espacio en el bolsillo de las mujeres para llevar sus objetos personales.
