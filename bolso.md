@@ -2,13 +2,7 @@ nombre: bolso de mano
 integrantes: Yeferson Londoño-Jorge Jiménez
  
 
-hola si soy yo denuevo lo normal siempre aca sin hacer nada matando el tiempo para poder conseguir puntuacion xd
-si lo nromal basicamente.
-y q contas de bueno  ? 
-yo nada y vos
-pues tampoco solo unos cambios en mi vida y mi pelo y ya
-y eso es bueno o malo segun tu punto de vista ?
-ni bueno ni malo, no me agrada tanto pero ahi se lleva
+
 
 # 2-Análisis, delimitación de la situación problema: Poco espacio en el bolsillo de las mujeres para llevar sus objetos personales.
 
