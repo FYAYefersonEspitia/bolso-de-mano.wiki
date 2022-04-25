@@ -16,3 +16,5 @@ integrantes: Yeferson Londoño-Jorge Jiménez
 bolso de mano: es pequeño y se puede llevar a cualquier lado, no generan incomodidad y se pueden llevar artículos personales
 bolso de viaje: tiene bastante capacidad pero es muy incomodo de llevar.
 bolso deportivo: tiene bastante espacio pero no ce puede llevar a cualquier lugar. 
+
+
