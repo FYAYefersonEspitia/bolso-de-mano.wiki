@@ -1,1 +1,0 @@
-Poco espacio en el bolsillo de las mujeres para llevar sus objetos personales.
